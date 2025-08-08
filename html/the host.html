@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <style>
+        .popicon {
+            border-radius: 50%;
+            border: 2px red solid;
+        }
+
+        nav{
+            background-color: red;
+        }
+        @media(max-width:480px) {
+            #title {
+                font-size: 15px;
+                font-weight: bold;
+            }
+
+            #last {
+                font-size: 20px;
+            }
+            #play {
+                width: 200px;
+                padding: 5px;
+                margin-top: 10px;
+                margin-right: 10px;
+                 height: 50px ;
+            
+            }
+             #play p {
+                margin-top: 5px;
+                font-size: 15px;
+             }
+    
+
+            #apple {
+                margin-top: 10px;
+                 width: 230px;
+              height: 55px ;
+                padding: auto;
+            }
+            #apple p{
+                margin-top: 10px;
+                margin-left: 5px;
+            }
+            #apple img{
+                margin-top: 10px;
+            }
+        
+        }
+
+        @media(min-width:481px)and(max-width:768px) {
+            #title {
+                font-size: 10px;
+                font-weight: bold;
+            }
+            #apple{
+            padding: 10px;
+            }
+            
+        }
+
+        @media (min-width:769px)and(max-width:1279px) {
+             
+        }
+
+
+        @media(min-width:1280px) {
+            #play{
+                width: 200px;
+                padding: 2px;
+                margin-top: 10px;
+                margin-right: 10px;
+                 height: 50px ;
+            }
+              #apple {
+                margin-top: 10px;
+                 width: 230px;
+                padding: 4px;
+                 height: 50px ;
+            }
+            #last{
+                font-size: 20px;
+                font-weight: bold;
+            }
+        }
+         
+        .button95 {
+            color: black;
+            background-color: white;
+            border: 5px solid green;
+            border-radius: 50%;
+        }
+
+        .buttonimbd {
+            background-color: yellow;
+            border: none;
+            border-radius: 5px;
+
+        }
+
+        .hd {
+            border: none;
+        }
+
+        .cc {
+            border-radius: 40%;
+        }
+        .video{
+            margin-top: 100px !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top " id="nav">
+        <div class="container-fluid">
+            <img src="popflix icon.png" class="popicon" alt="Bootstrap" width="50" height="50">
+
+            <a class="navbar-brand text-white" href="#">Popflix</a>
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 me-5">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="movies.html">Movies</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="tvshows.html">TvShows</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="audiobook.html">AudioBook</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="blog.html">Blog</a>
+                    </li>
+                </ul>
+                <form class="d-flex me-5" role="search">
+                    <input class="form-control me-2 rounded" type="search" placeholder="Search" aria-label="Search" />
+                </form>
+                <a href="accont.html"> <i class='bxr  bx-user-circle me-5  mt-sm-2 fs-1' style='color:#010101'></i></a>
+
+
+            </div>
+        </div>
+    </nav>
+    <!-- hero section -->
+    <section class="hero  " id="home">
+        <!-- audio -->
+        <iframe width="" height="500" class="w-100 video" src="https://www.youtube.com/embed/W6Kq20xYRk0?si=f_bzmUnJzZ_qyOwW"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <!-- icons -->
+        <div class="">
+            <div class="d-flex justify-content-between">
+                <h1 class="fw-bold mb-33">THE HOST</h1>
+                <i class='bxr  bx-bookmark' style='color:#010101'></i>
+            </div>
+
+
+            <p class="text-dark mt-2"> English <span class="fw-bold"> 2022 </span> <button
+                    class="hd bg-dark text-white rounded fw-bold ">4K Ultra HD</button> 1 hr 45 min </p>
+            <div class="container">
+                <p class="container">The HOst explores a post-invasion Earth where alien "Souls"possess human bodies.One
+                    such soul,Wanderer,is inserted into a young woman named melanie stryder-but melanie refuses to
+                    fade,creating a unique innner barttle of wills. The audiobook captures their emotional comfict and
+                    the broader story of survial,love,and identity. </p>
+
+                <p class=""> <span class="fw-bold">Narrator :</span>Typically Kate Reading,know for her expressive,clear
+                    voice and ability to handle multiple charracter tones character tones distinctil. </p>
+                <p class=""><span class="fw-bold">Length :</span>Approximately 23 hours (full unabridged version)</p>
+                <p class=""><span class="fw-bold">Publisher : </span>Hachette Audio</p>
+                <p class=""><span class="fw-bold">Format : </span>Available on platform like Audible,Google Play
+                    Books,and Apple Books </p>
+            </div>
+            <div class="">
+                <button class="btn btn-danger px-5 me-2">Add TO LIST</button>
+                <i class='bxr  bx-like fw-bold fs-3 me-2' style='color:#010101'></i><span class="fw-bold">748</span>
+                <i class='bxr  bx-dislike  fw-bold fs-3 me-2' style='color:#010101'></i> <span
+                    class="fw-bold">250</span>
+                <i class='bxr  bxs-arrow-to-bottom-stroke  fw-bold fs-1 ms-2' style='color:#060606'></i>
+            </div>
+        </div>
+    </section>
+    </div>
+
+
+    <section class="movies img" id="movies">
+        <h2 class="mt-5 fs-3 fw-bold ms-4">RELATED AUDIOBOOKS</h2>
+        <!-- Product Cards-->
+        <div class="container mt-5  Product-card">
+            <div class="row ">
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3 ">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu9.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Romance</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3 ">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="t9.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3 ">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu11.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3 ">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu12.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu13.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2022</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Thriller</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu14.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu7.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu5.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu 2.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2022</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Thriller</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu6.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu9.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 col-sm-6 col-lg-3">
+                    <div class="card h-50 w-100">
+                        <a href="audiobook.html">
+                            <img src="mu8.jpg" height="200" class="card-img-top rounded-4 " alt="Product 1">
+                        </a>
+                        <div class="card-body lh-1">
+                            <div class="d-flex">
+                                <P class="text-start fw-bold ms-1 ">Dolby Atmos</P>
+                                <P class="year ms-auto fw-bold ">2019</P>
+                            </div>
+                            <p class="Action card-text fw-bold text-danger  ">Action</p>
+                            <h5 class="SPIDER card-title fs-3 fw-bold ">THE HOST</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+  <footer class="container">
+    <!-- icon -->
+        <div class="d-flex container ">
+            <img src="popflix icon.png" class="popicon" alt="Bootstrap" width="30" height="30">
+            <div class="ms-2">
+                <h2>Popflix</h2>
+                <p>2025 popflix Limited</p>
+            </div>
+
+        </div>
+          <!-- footer -->
+        <div class="d-flex row container">
+            <div class="col-sm-6 col-md-3 col-lg-3">
+                <h5 class="">Company</h5>
+                <p class="text-muted">About us</p>
+                <p class="text-muted">Popflix corporate</p>
+                <p class="text-muted">Careers</p>
+                <p class="text-muted">Team</p>
+
+            </div>
+            <div class="col-sm-6 col-md-3 col-lg-3 ">
+                <h5 class="">Contact us</h5>
+                <p class="text-muted">Help & Support</p>
+                <p class="text-muted">Partner with us</p>
+                <p class="text-muted">Ride with us</p>
+            </div>
+            <div class="col-sm-6 col-md-3 col-lg-3 ">
+                <h5 class="">Legal</h5>
+                <p class="text-muted">Terms&condition</p>
+                <p class="text-muted">Cookie policy</p>
+                <p class="text-muted">privacy policy</p>
+
+            </div>
+            <div class="col-sm-6 col-md-3 col-lg-3 ">
+                <h5 class="">Information</h5>
+                <p class="text-muted">Location</p>
+                <p class="text-muted">Email</p>
+                <p class="text-muted">Social Media</p>
+            </div>
+        </div>
+        <div class="d-flex flex-row-reverse me-5 mb-5 pb-5">
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAA+5JREFUSEvVVk2IHEUU/l5316vZmb0YkhCXaDCBVROUjf8RDARET6siKIo/GEUwaBTRKEY8uXpwg5oYf/AQSVRE9CJ6EmMQc0gQNbAkKmqM+BcNGtDsbtertp9TQ4/MzvTYk8uC79Zd9ep7P9/7qgjzbDTPePhfAMa1Wu20LMtG4jj+3Tl3BIAbtFKDZriImTcCuALA+QCSLoCDqro7juNn0jQNAfS1SkBr7f2qOgGgXpxyCMAUgO8ArCKiNaq6sFjLVHWr9/7Rfln/FyAZY54jorsBzKjqi3Ecby/LoFarLcvz/C4ADwMtXkxFUXR1mqYhqDnWF9AYs70AOxJF0bqqUoVTkyS5NIqiVwEsB/CtiIwBONGJWApojNlARC8A+D5JkjUzMzO/DEoKAA1m/qjo9dsicl0V4DAzh8Y3iGjMOfcVAGOMuR1A6r3fWQXOzGcD+ByAjaLo8jRNd7d9ejK01j6gqluaFZoQkcfCRmZ+skmCRwD8bYxZOj09fbQK1Fr7oKpOEtFe59xlfQGZ+RMAFxhjTm0fzMzfAFgRnIhok3MuBFRllplD/yIRWQTgj5Z/p9fw8PBiEfkVwH4RuaS9xsxfADir+H5HRK6pQisqsw/AxZ1lnQNojFlNRJ8BeE1EbukAfArAJgA+iqIzy+heFoAx5lkiuk9Vb2v3fg5grVZbl+f5h4Ghzrkwfy1rNBpLvPeBSJaIxp1z7w2SoTFmPRHtIKKHnHOTPSU1xlxERPublH5XRK7qPNRau1FVtwH4K8/z8SzLAvVbNjQ0tHR2dvbH7iAKlXpaVe/w3u/oAQQQNPM3AIdEZFX3AcwchvpmAArgcRGZYOZrAexU1TC3u7z3B9p+1tqXVfVOIrrSOfd+GWAYgTB3o0Q06pz7ugs0yN1WIgpCHixI1xmde0RkMYBj4Z8x5igRLRCRBW3F6ZlDZm4RhIhecs5tKOtVkVUQ9DDgnfaDiJwefjDz9c31NwHMYXUPYL1eH8my7HBwKqL9sx9BjDHnAbg1iqIxVT2WJMm9hQwGeTsIYJmqru4sc5mWxsx8HEAuIqcU/RqElP/uYeY3ANygqs977+/pdO4BTJJkbfN2CAx8S0RCWU7G6sz8SpN0wW9KRC7svhfLevhEs5qbw+yo6s8AwnisVdXXmXlLHx1daK29UVU3A1gC4EAcx+Nlo1IG+CmA0Jsy8wD2APgJQBDwEQArAYRMgoUbf5v3PgCXvnO6Adtz6Ilon6p+kOf5nizLvrTW3qSqgbWjJZGcIKJdRDRZdVF3S9tyVV3hnNvbfC7MlqUYVCXP83NU9VxVPR7H8eE0TT8e9OVW+Yg6GcYMsnfeAf8BUh+gLDYxlmoAAAAASUVORK5CYII=" class="" alt="Bootstrap" width="30" height="30">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAAt5JREFUSEu9lk2oTVEUx/9r33PWfk+k9wYmJDE38UhKYoBMFAMSIaH0lOQrj+f5JkS+igxIrygmYqgenoFMKANlhpj4KOo6e5177/KO3nnde+4595xLObOzz/qv3/6fvfbam/CfH/rPPLQLnGitnVer1aYQ0SRV/WKM+eicewHgS5HJFwEaZl4FYAOARQC8lMQ1VX0K4FYYhrcBVLPgLYHW2sWqehXAjCKzH435QETbnHMP0zSZQGvtTlU9A8C0AYtDFUCfiJxMalOB1tpdo7C/YDVIDojI8fqRJqC1dpmqPipA+gHgAoC3xpjPAEq1Wm02gAZXRLTcOfcgzpcEesz8DsC0HOAbz/OWlMvlT4m4bmb+mhh7LyJRDVSi8Qag7/ubiOhGDqyqqj1hGL5KiUsDQlU3h2H4J28DkJlfAuhpBSSiYefc/PoYz/MWGGOisQkA9qToX4rInAZgZ2fnlGq1+iFv7YjounNuaxzHzCsB3MvTeZ43OVqCMYe+768nopt5QgAnRKQvjrPW7lDV83k6Vd0QhuGtMSAzR0mO5QmjKhSR/e0CY129w3NEtDMNqKpDRPQk+maMeRYEweM4zvf9uUS0dPR9KoCNGZMeFJG19Q77R4rocEbwIRE5kueemdcAGMyY9JUwDHvrHW4homsZSftF5GgB4ACAQxlxUas7Ue9wJoDX/+jwDoDoZGl6jDELgyAYSu7DjwAm5zhJVmmvql7K0fwUke6o2ySBB0fqIm+tklW6XVUv5gDPisjupk4DoIuZ3wMY3yJBuw4Dz/Oml8vlqME3XzGYeQWA+y2A7TpcLSJ343yp5yEzR/3wdAa0HYdN2ynzxGfmvQBOpUCLAgdEpGlfF7nTRKXeVQfO+6XfiWidcy71EC9ya4vOuH0j18Dekd/cmdJL4yotA7gsItFSfMuqgSLAWDuuo6NjbqVSkUqlMlzXS2eVSqWuIAieA/iV143aAeblKvT9N1HJPyzgnkgJAAAAAElFTkSuQmCC" class="" alt="Bootstrap" width="30" height="30">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAA95JREFUSEvNVl2IVVUU/r7T2WtHUyBCfyrYi5TUlA9RRGJR4EO99AMNVj5EEEmNmoZN9B9m9qeYPij9QPZLqY9F9DCERlQMEVlUD0ZEIQZJxEyz1773rM4e7hnOnXuvc6eHof149l77O+tb3/rWJuZ5cZ7x8L8EpPd+GclFs7HRbDZPxhi/BVD0OtszQxEZNLOXSF4N4IzZwGr7AcBYURQjjUbj8My4roDe+40JDEAG4G8AvwD4EsCvPf+cXGJmVwC4AMBZrXNbVfWxekwHoHNuBckxkn+a2TpVPTCH7KaOishNZraP5DlZll03OTk5Wt3RDXCU5LUkbwghfDQXMOfc5VmWrcyy7IOiKC4tM/4QwI+qelEvwLNF5ASAo6o6OBewVmZHAVxsZi/HGDeISBLQJQAGVTXttbdFnuersiz7FMC7qnp7F8CFIrKe5PVmdhmA7wGMOud2jY+PH/fe7zWzNWY2HGPcLyJvAbgDwJCqvt8BKCK3lH9z0Mz2xBiH64AiMgTglZog6tsTZrY5xri3/tE5t4PkAySHQwh7OgCdc2tJ7i/rvk1VH6mCvfcXmtnXAE4H8AKAN1T1mPd+qZndVvbd4wBOM7OrYoxfVHEi8hyALSQ3hRB2dgO8i+TrJdVPqeqTtcBDAG4G8JCqPj+Taufc3SRfLak+HEJYVYvbnmJIbg4h7DgV4NOq+kQtMPXfElVNGabG7lgiMgmgoapn1uKeBTBCcksIITHTLpoapc+o6qOtwFxEIoC/VHVBL+WKyE8AluV5vnhiYuL3lmq3AkilGVHVRG9PwO2q+nDtT39ODtJHhkVJ+bQNisi2kpF0z3Qp2hpfRO4E8OZM0YjIVA3N7J4YY1Jq26rU3aWGFaUPhhCSVbZnKCKpZ1LvtGXonLuS5GeJVpJrQwjJQaZWnufXZFn2DoBFJFeHED6p9pxzLybBkNwYQtjVDfDW0hkOmNnOGOOmehqt+r4GwJH8w8yOAVgK4DwAzdRvIYTdM2J2k7zfzO6NMe7rAKw5zduqmuidSd3yZAokk/TzNPdIfl4UxYYY41iX86k86Z41pZ++1wE4MDBwbozxeB9e6p1zgzHG70pB/HMK5VbeuiLG+E0HYEvKyR+Xk7yxXqtel/b67r1fXTrPx612Wli9AjrGk4gkRzlkZifKWt33H+fhUJoYaR6Wc3V9vbZdJ375vDgIIBl5Wr8BOALghz6yTHNvZWnyi6foI4+0rM6q2F5vGjrn1pFMXlg9F/rAmz6S7C89L5K7JJeaXrM9Exc454ZInt8PGsmTzWbzq0ajkQQy3i1mNsB+cOZ0Zt4B/wXDH6gsaxS1zwAAAABJRU5ErkJggg==" class="" alt="Bootstrap" width="30" height="30">
+        </div>
+        <div class="row lastbottom ">
+            <p class="col-sm-6 col-md-6 col-lg-6  "id="last" >For better experience,download the app now</p>
+            <div class=" d-flex border border-black rounded-4 col-sm-6 col-md-3 col-lg-3 " id="play">
+                <img src="playstore icon.webp" class="playicon" alt="Bootstrap" width="40" height="40">
+                <p>Get it on Google Play</p>
+            </div>
+            <div class=" d-flex border border-black rounded-4 col-sm-6 col-md-3 col-lg-3  " id="apple">
+                <img src="apple icon.png" class="mt-2" alt="Bootstrap" width="30" height="30">
+                <p class="">Download on the App store</p>
+            
+
+            </div>
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
